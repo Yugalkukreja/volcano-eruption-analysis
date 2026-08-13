@@ -2,7 +2,7 @@
 
 An interactive Tableau Story exploring 1,328 volcanic eruptions recorded over the last ~14,000 years, using real-world data from the Smithsonian Institution's Global Volcanism Program (GVP) Holocene Volcano Database.
 
-**🔗 [View the live interactive story on Tableau Public](YOUR_TABLEAU_PUBLIC_LINK_HERE)**
+**🔗 [View the live interactive story on Tableau Public](https://public.tableau.com/app/profile/yugal.kukreja/viz/VolvanoEruptionAnalysis/VolcanoEruptionAnalysis)**
 
 ---
 
