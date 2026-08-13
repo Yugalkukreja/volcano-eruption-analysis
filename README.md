@@ -43,7 +43,7 @@ The analysis is built as a five-part Tableau Story, moving from a high-level ove
 - Dataset used for this analysis: [`Volcano+Data_2023.10.26.xlsx`](Volcano+Data_2023.10.26.xlsx)
 ## Tableau Workbook
  
-- [`Volvano Eruption Analysis.twbx`](Volvano%20Eruption%20Analysis.twbx) — the full Tableau workbook, viewable in Tableau Desktop or Tableau Reader
+- [`Volcano Eruption Analysis.twbx`](Volcano%20Eruption%20Analysis.twbx) — the full Tableau workbook, viewable in Tableau Desktop or Tableau Reader
 ## Tools & Techniques
  
 - **Tableau Public / Tableau Desktop** — visualization and dashboard design
